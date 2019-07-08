@@ -1,1 +1,1 @@
-![](https://imgur.com/k9EvldW) Welcome to the Doctor-pi wiki!
+![](https://i.imgur.com/k9EvldW.jpg) Welcome to the Doctor-pi wiki!
